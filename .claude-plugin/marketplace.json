@@ -1,0 +1,29 @@
+{
+  "name": "formularios-herencias-y-donaciones-escritos-y-documentos",
+  "owner": {
+    "name": "Derecho Virtual",
+    "url": "https://jurisprudenciator.lexiaipro.org"
+  },
+  "metadata": {
+    "description": "Herencias, testamentos y donaciones — Contestaciones y oposiciones, Recursos, Escritos de trámite y Comunicaciones y cartas · España (71 formularios). Para las sucesiones: testamentos (también forales), aceptación y renuncia de la herencia, declaración de herederos, partición y división judicial, legítimas, colación, desheredación, albaceas y contadores-partidores, y donaciones. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "formularios-herencias-y-donaciones-escritos-y-documentos",
+      "source": "./",
+      "description": "Herencias, testamentos y donaciones — Contestaciones y oposiciones, Recursos, Escritos de trámite y Comunicaciones y cartas · España (71 formularios). Para las sucesiones: testamentos (también forales), aceptación y renuncia de la herencia, declaración de herederos, partición y división judicial, legítimas, colación, desheredación, albaceas y contadores-partidores, y donaciones. Requiere Jurisprudenciator conectado: sin él las skills no redactan ni verifican nada.",
+      "version": "1.0.0",
+      "category": "legal",
+      "keywords": [
+        "jurisprudenciator",
+        "legal",
+        "españa",
+        "formularios",
+        "modelos",
+        "civil",
+        "sucesiones"
+      ]
+    }
+  ]
+}
